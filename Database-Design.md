@@ -34,7 +34,7 @@ These tables are written by the pickup processing code.
 
 stores index of rider assigned to stack
 
-## stackorder
+## route
 
 stores optimized delivery route for rider assigned to each stack.
 
@@ -51,5 +51,5 @@ CREATE TABLE orderholder ( rdy, rst, x, y );
 CREATE TABLE rider  ( x, y );
 CREATE TABLE config  ( ZoneDimKm, PickupWindowSecs, CloseRiderDistanceKm );
 CREATE TABLE stacks ( rider );
-CREATE TABLE stackorder ( stack, orderIndex );
+CREATE TABLE route ( stack, orderIndex );
 ```
