@@ -32,7 +32,10 @@ These tables are written by the pickup processing code.
 
 ## stack
 
-stores index of rider assigned to stack
+stores stacked orders
+
+* index of restaurant
+* index of rider assigned to stack
 
 ## route
 
@@ -50,6 +53,8 @@ CREATE TABLE restaurant  ( x, y );
 CREATE TABLE orderholder ( rdy, rst, x, y );
 CREATE TABLE rider  ( x, y );
 CREATE TABLE config  ( ZoneDimKm, PickupWindowSecs, CloseRiderDistanceKm );
-CREATE TABLE stacks ( rider );
+CREATE TABLE stacks ( rst, rider );
 CREATE TABLE route ( stack, orderIndex );
 ```
+
+Note that sqlite database indices are 1-based.
