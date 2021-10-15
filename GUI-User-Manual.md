@@ -1,4 +1,4 @@
-The GUI application provides a simple way to test the server application.  There are two tabs
+The GUI application provides a simple way to test the server application.  There are three tabs
 
 # Server Tab
 
@@ -19,3 +19,11 @@ Adjust simulation parameters.
 
 * Adjust simulation parameters as required.
 * Click SAVE button to write parameters to database.  They will be used for the next simulation.
+
+# Results Tab
+
+Display stacked orders dor a restaurant.
+
+![image](https://user-images.githubusercontent.com/2046227/137547074-ee161cbe-1eda-433d-9593-4f0f12f51593.png)
+
+Enter restaurant number ( 1-based ) to display the stacked orders for that restaurant.
